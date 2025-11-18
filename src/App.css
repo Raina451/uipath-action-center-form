@@ -2,18 +2,37 @@
   min-height: 100vh;
   padding: 2rem;
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
+  background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+  position: relative;
 }
-
 .container {
-  max-width: 1200px;
+  max-width: 800px;
   width: 100%;
   margin: 0 auto;
+  position: relative;
+  z-index: 10;
 }
-
 @media (max-width: 768px) {
   .app {
     padding: 1rem;
   }
+  .container {
+    max-width: 100%;
+  }
+}
+/* Background pattern */
+.app::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: 
+    radial-gradient(circle at 25% 25%, rgba(59, 130, 246, 0.05) 0%, transparent 50%),
+    radial-gradient(circle at 75% 75%, rgba(16, 185, 129, 0.05) 0%, transparent 50%);
+  pointer-events: none;
 }
