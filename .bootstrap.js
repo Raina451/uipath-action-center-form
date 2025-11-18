@@ -77,11 +77,7 @@ function updateWranglerJsonc() {
 }
 
 function runSetupCommands() {
-    const commands = [
-    "bun add uipath-sdk@^1.0.0-dev.1",
-    "bun add buffer@^6.0.3",
-    "bun add -D vite-plugin-node-polyfills@^0.24.0"
-];
+    const commands = [];
     
     if (commands.length === 0) {
         console.log('⊘ No setup commands to run');

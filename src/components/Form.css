@@ -1,0 +1,5 @@
+/* Legacy styles - now using Tailwind CSS classes in LoanApplicationForm.tsx */
+/* This file is kept for backward compatibility but is no longer actively used */
+.form-container {
+  /* Styles moved to Tailwind classes */
+}
