@@ -2,7 +2,7 @@
 
 A modern loan application review form with seamless UiPath Action Center integration, built with React and deployed on Cloudflare Workers.
 
-[cloudflarebutton]
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/Raina451/uipath-action-center-form)
 
 ## Overview
 
@@ -157,7 +157,7 @@ The application provides several API endpoints for development and testing:
 
 ### Cloudflare Workers Deployment
 
-[cloudflarebutton]
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/Raina451/uipath-action-center-form)
 
 #### Manual Deployment
 
